@@ -4,7 +4,7 @@
 - **Company Name:** JPK IMMO Express
 - **Directory:** jpk_immo_express
 - **Address/Contact:** 
-  - yaounde,emonbo garage japonais, Yaound�, Cameroon
+  - yaounde,emonbo garage japonais, Yaoundé, Cameroon
   - 
   - +237 6 55 92 89 72
   - 
